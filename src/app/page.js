@@ -44,6 +44,7 @@ export default function Home() {
           />
           <Button
             className="w-15 h-10 bg-[#3C82F6] hover:bg-[#3C82F6]"
+            disabled={value.length === 0}
             onClick={() => {
               setTodos([
                 ...todos,
@@ -103,6 +104,7 @@ export default function Home() {
                   <p className="flex-1">{item.text}</p>
                   <Button
                     className="bg-[#FEF2F2] text-[#EF4444] font-normal text-sm"
+                    variant="destructive"
                     onClick={() => {
                       deleteItem(item);
                     }}
